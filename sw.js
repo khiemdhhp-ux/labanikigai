@@ -1,5 +1,5 @@
 // Service Worker — La Bàn Ikigai Chọn Ngành
-const CACHE_NAME = 'laban-ikigai-v4';
+const CACHE_NAME = 'laban-ikigai-v5';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', e => {
